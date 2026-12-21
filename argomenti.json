@@ -1,0 +1,1675 @@
+{
+  "versione": 7,
+  "regole": {
+    "completamentoPercentuale": 70,
+    "ordineLivelliPerLuogo": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "isolamentoAvventura": true,
+    "sceltaMultiplaNegliEsercizi": false
+  },
+  "argomentiPerAvventura": {
+    "numeralia": {
+      "ammessi": [
+        "insiemi",
+        "numeri naturali",
+        "operazioni e proprietà",
+        "potenze",
+        "notazione scientifica di base",
+        "divisibilità",
+        "numeri primi",
+        "MCD e mcm",
+        "frazioni di base",
+        "enti geometrici",
+        "segmenti",
+        "angoli",
+        "triangoli",
+        "poligoni",
+        "raccolta e rappresentazione di dati"
+      ],
+      "nonAmmessi": [
+        "equazioni",
+        "piano cartesiano",
+        "Pitagora",
+        "numeri relativi",
+        "proporzioni",
+        "probabilità",
+        "solidi",
+        "percentuali"
+      ]
+    },
+    "arithmos": {
+      "ammessi": [
+        "operazioni con le frazioni",
+        "espressioni frazionarie",
+        "decimali limitati e periodici",
+        "frazioni generatrici",
+        "radice quadrata",
+        "rapporti",
+        "proporzioni",
+        "proporzionalità diretta e inversa",
+        "percentuali",
+        "sconti",
+        "interessi",
+        "quadrilateri",
+        "equiestensione",
+        "aree",
+        "Pitagora",
+        "isometrie",
+        "media",
+        "moda",
+        "mediana",
+        "media, moda, mediana"
+      ],
+      "nonAmmessi": [
+        "equazioni di primo grado",
+        "piano cartesiano",
+        "probabilità",
+        "solidi"
+      ]
+    },
+    "enigmora": {
+      "ammessi": [
+        "numeri relativi",
+        "calcolo letterale",
+        "monomi",
+        "polinomi",
+        "prodotti notevoli",
+        "equazioni di primo grado",
+        "piano cartesiano",
+        "retta y = mx + q",
+        "probabilità",
+        "similitudine",
+        "circonferenza e cerchio",
+        "poligoni inscritti e circoscritti",
+        "poliedri",
+        "solidi di rotazione",
+        "densità"
+      ],
+      "nonAmmessi": []
+    },
+    "chora": {
+      "ammessi": [
+        "sequenze logiche",
+        "matrici logiche",
+        "logica simbolica",
+        "equilibri logici",
+        "logica aritmetica",
+        "logica geometrica",
+        "deduzione a indizi",
+        "ordine logico",
+        "pixelarium",
+        "figure geometriche",
+        "deduzione relazionale",
+        "percorsi logici",
+        "logica deduttiva",
+        "simmetria e rotazioni",
+        "logica booleana",
+        "logica combinatoria",
+        "logica su griglia",
+        "equiestensione logica"
+      ],
+      "nonAmmessi": []
+    }
+  },
+  "riepilogoGeneratori": {
+    "totale": 115,
+    "perAvventura": {
+      "numeralia": {
+        "totale": 31,
+        "livello1": 11,
+        "livello2": 14,
+        "livello3": 6
+      },
+      "arithmos": {
+        "totale": 39,
+        "livello1": 11,
+        "livello2": 19,
+        "livello3": 9
+      },
+      "enigmora": {
+        "totale": 30,
+        "livello1": 9,
+        "livello2": 13,
+        "livello3": 8
+      },
+      "chora": {
+        "totale": 15,
+        "livello1": 6,
+        "livello2": 7,
+        "livello3": 2
+      }
+    }
+  },
+  "luoghi": [
+    {
+      "luogo": "sanctuarium_numerorum",
+      "avventura": "numeralia",
+      "oggettoGiocoId": "stele_trama",
+      "superficie": "stone_slab",
+      "esercizi": [
+        {
+          "slot": 1,
+          "livello": 1,
+          "generatorId": "num_insiemi_cardinalita",
+          "argomento": "insiemi"
+        },
+        {
+          "slot": 2,
+          "livello": 1,
+          "generatorId": "num_naturali_valore_posizionale",
+          "argomento": "numeri naturali"
+        },
+        {
+          "slot": 3,
+          "livello": 1,
+          "generatorId": "spiral_colonna_numeralia",
+          "argomento": "operazioni e proprietà"
+        },
+        {
+          "slot": 4,
+          "livello": 2,
+          "generatorId": "spiral_box_numeralia",
+          "argomento": "operazioni e proprietà"
+        },
+        {
+          "slot": 5,
+          "livello": 2,
+          "generatorId": "num_enti_geometrici_fondamentali",
+          "argomento": "enti geometrici"
+        },
+        {
+          "slot": 6,
+          "livello": 2,
+          "generatorId": "num_segmenti_somma_differenza",
+          "argomento": "segmenti"
+        },
+        {
+          "slot": 7,
+          "livello": 3,
+          "generatorId": "g6_espressioni_aritmetiche",
+          "argomento": "operazioni e proprietà"
+        },
+        {
+          "slot": 8,
+          "livello": 3,
+          "generatorId": "spiral_problema_tappe_numeralia",
+          "argomento": "operazioni e proprietà"
+        }
+      ]
+    },
+    {
+      "luogo": "bosco_pietre_incise",
+      "avventura": "numeralia",
+      "oggettoGiocoId": "pozzo_radura",
+      "superficie": "stone_slab",
+      "esercizi": [
+        {
+          "slot": 1,
+          "livello": 1,
+          "generatorId": "g6_criteri_divisibilita",
+          "argomento": "divisibilità"
+        },
+        {
+          "slot": 2,
+          "livello": 1,
+          "generatorId": "num_potenze_valore",
+          "argomento": "potenze"
+        },
+        {
+          "slot": 3,
+          "livello": 1,
+          "generatorId": "num_raccolta_dati_frequenza",
+          "argomento": "raccolta e rappresentazione di dati"
+        },
+        {
+          "slot": 4,
+          "livello": 2,
+          "generatorId": "g6_scomposizione_primi",
+          "argomento": "numeri primi"
+        },
+        {
+          "slot": 5,
+          "livello": 2,
+          "generatorId": "g7_proprieta_potenze_basi_uguali",
+          "argomento": "potenze"
+        },
+        {
+          "slot": 6,
+          "livello": 2,
+          "generatorId": "g7_notazione_scientifica",
+          "argomento": "notazione scientifica di base"
+        },
+        {
+          "slot": 7,
+          "livello": 3,
+          "generatorId": "g6_calcolo_mcd",
+          "argomento": "MCD e mcm"
+        },
+        {
+          "slot": 8,
+          "livello": 3,
+          "generatorId": "g6_calcolo_mcm",
+          "argomento": "MCD e mcm"
+        }
+      ]
+    },
+    {
+      "luogo": "ponte_multipli",
+      "avventura": "numeralia",
+      "oggettoGiocoId": "abaco_pietra",
+      "superficie": "chess_table",
+      "esercizi": [
+        {
+          "slot": 1,
+          "livello": 1,
+          "generatorId": "g6_tipo_frazione",
+          "argomento": "frazioni di base"
+        },
+        {
+          "slot": 2,
+          "livello": 1,
+          "generatorId": "g6_angoli_complementari_supplementari",
+          "argomento": "angoli"
+        },
+        {
+          "slot": 3,
+          "livello": 1,
+          "generatorId": "spiral_frazione_visiva_numeralia",
+          "argomento": "frazioni di base"
+        },
+        {
+          "slot": 4,
+          "livello": 2,
+          "generatorId": "g6_frazioni_equivalenti",
+          "argomento": "frazioni di base"
+        },
+        {
+          "slot": 5,
+          "livello": 2,
+          "generatorId": "g6_frazione_quantita",
+          "argomento": "frazioni di base"
+        },
+        {
+          "slot": 6,
+          "livello": 2,
+          "generatorId": "g6_perimetro_poligoni",
+          "argomento": "poligoni"
+        },
+        {
+          "slot": 7,
+          "livello": 3,
+          "generatorId": "g6_somma_angoli_interni",
+          "argomento": "poligoni"
+        },
+        {
+          "slot": 8,
+          "livello": 3,
+          "generatorId": "num_triangoli_perimetro_angoli",
+          "argomento": "triangoli"
+        }
+      ]
+    },
+    {
+      "luogo": "agora_rapporti",
+      "avventura": "arithmos",
+      "oggettoGiocoId": "obelisco_misura",
+      "superficie": "stone_slab",
+      "esercizi": [
+        {
+          "slot": 1,
+          "livello": 1,
+          "generatorId": "ari_rapporti_semplici",
+          "argomento": "rapporti"
+        },
+        {
+          "slot": 2,
+          "livello": 1,
+          "generatorId": "g6_somma_frazioni",
+          "argomento": "operazioni con le frazioni"
+        },
+        {
+          "slot": 3,
+          "livello": 1,
+          "generatorId": "ari_decimali_limitati_periodici",
+          "argomento": "decimali limitati e periodici"
+        },
+        {
+          "slot": 4,
+          "livello": 2,
+          "generatorId": "g6_prodotto_frazioni",
+          "argomento": "operazioni con le frazioni"
+        },
+        {
+          "slot": 5,
+          "livello": 2,
+          "generatorId": "g7_termine_incognito_proporzione",
+          "argomento": "proporzioni"
+        },
+        {
+          "slot": 6,
+          "livello": 2,
+          "generatorId": "ari_frazione_generatrice",
+          "argomento": "frazioni generatrici"
+        },
+        {
+          "slot": 7,
+          "livello": 3,
+          "generatorId": "ari_espressioni_frazionarie",
+          "argomento": "espressioni frazionarie"
+        },
+        {
+          "slot": 8,
+          "livello": 3,
+          "generatorId": "g7_tre_semplice_diretto_inverso",
+          "argomento": "proporzionalità diretta e inversa"
+        }
+      ]
+    },
+    {
+      "luogo": "molo_bilance",
+      "avventura": "arithmos",
+      "oggettoGiocoId": "stadera_molo",
+      "superficie": "chess_table",
+      "esercizi": [
+        {
+          "slot": 1,
+          "livello": 1,
+          "generatorId": "ari_percentuale_base",
+          "argomento": "percentuali"
+        },
+        {
+          "slot": 2,
+          "livello": 1,
+          "generatorId": "ari_media",
+          "argomento": "media"
+        },
+        {
+          "slot": 3,
+          "livello": 1,
+          "generatorId": "ari_moda",
+          "argomento": "moda"
+        },
+        {
+          "slot": 4,
+          "livello": 2,
+          "generatorId": "g7_calcolo_percentuali_sconti",
+          "argomento": "sconti"
+        },
+        {
+          "slot": 5,
+          "livello": 2,
+          "generatorId": "ari_mediana",
+          "argomento": "mediana"
+        },
+        {
+          "slot": 6,
+          "livello": 2,
+          "generatorId": "g7_scala_riduzione",
+          "argomento": "rapporti"
+        },
+        {
+          "slot": 7,
+          "livello": 3,
+          "generatorId": "ari_interesse_semplice",
+          "argomento": "interessi"
+        },
+        {
+          "slot": 8,
+          "livello": 3,
+          "generatorId": "game_mercato_sommaterra",
+          "argomento": "sconti"
+        }
+      ]
+    },
+    {
+      "luogo": "terrazza_pitagora",
+      "avventura": "arithmos",
+      "oggettoGiocoId": "colonna_percentuali",
+      "superficie": "parchment",
+      "esercizi": [
+        {
+          "slot": 1,
+          "livello": 1,
+          "generatorId": "g8_radici_quadrate_perfette",
+          "argomento": "radice quadrata"
+        },
+        {
+          "slot": 2,
+          "livello": 1,
+          "generatorId": "ari_quadrilateri_proprieta",
+          "argomento": "quadrilateri"
+        },
+        {
+          "slot": 3,
+          "livello": 1,
+          "generatorId": "ari_equiestensione",
+          "argomento": "equiestensione"
+        },
+        {
+          "slot": 4,
+          "livello": 2,
+          "generatorId": "g7_area_rombo_trapezio",
+          "argomento": "aree"
+        },
+        {
+          "slot": 5,
+          "livello": 2,
+          "generatorId": "g7_calcolo_ipotenusa_cateto",
+          "argomento": "Pitagora"
+        },
+        {
+          "slot": 6,
+          "livello": 2,
+          "generatorId": "ari_isometrie_misure",
+          "argomento": "isometrie"
+        },
+        {
+          "slot": 7,
+          "livello": 3,
+          "generatorId": "g7_pitagora_rettangolo_quadrato",
+          "argomento": "Pitagora"
+        },
+        {
+          "slot": 8,
+          "livello": 3,
+          "generatorId": "g7_pitagora_triangolo_isoscele",
+          "argomento": "Pitagora"
+        }
+      ]
+    },
+    {
+      "luogo": "osservatorio_trama",
+      "avventura": "enigmora",
+      "oggettoGiocoId": "piedistallo_astrale",
+      "superficie": "stone_slab",
+      "esercizi": [
+        {
+          "slot": 1,
+          "livello": 1,
+          "generatorId": "g7_somma_algebrica_interi",
+          "argomento": "numeri relativi"
+        },
+        {
+          "slot": 2,
+          "livello": 1,
+          "generatorId": "g7_prodotto_interi_segno",
+          "argomento": "numeri relativi"
+        },
+        {
+          "slot": 3,
+          "livello": 1,
+          "generatorId": "eni_calcolo_letterale_valore",
+          "argomento": "calcolo letterale"
+        },
+        {
+          "slot": 4,
+          "livello": 2,
+          "generatorId": "g8_somma_monomi_simili",
+          "argomento": "monomi"
+        },
+        {
+          "slot": 5,
+          "livello": 2,
+          "generatorId": "g8_prodotto_monomi_polinomi",
+          "argomento": "monomi"
+        },
+        {
+          "slot": 6,
+          "livello": 2,
+          "generatorId": "eni_polinomi_grado_valore",
+          "argomento": "polinomi"
+        },
+        {
+          "slot": 7,
+          "livello": 3,
+          "generatorId": "eni_prodotti_notevoli",
+          "argomento": "prodotti notevoli"
+        },
+        {
+          "slot": 8,
+          "livello": 3,
+          "generatorId": "g7_potenze_esponente_negativo_segno",
+          "argomento": "numeri relativi"
+        }
+      ]
+    },
+    {
+      "luogo": "scogliera_segnali",
+      "avventura": "enigmora",
+      "oggettoGiocoId": "obelisco_segnali",
+      "superficie": "stone_slab",
+      "esercizi": [
+        {
+          "slot": 1,
+          "livello": 1,
+          "generatorId": "g8_equazioni_lineari_base",
+          "argomento": "equazioni di primo grado"
+        },
+        {
+          "slot": 2,
+          "livello": 1,
+          "generatorId": "g8_probabilita_classica",
+          "argomento": "probabilità"
+        },
+        {
+          "slot": 3,
+          "livello": 1,
+          "generatorId": "eni_similitudine_lati",
+          "argomento": "similitudine"
+        },
+        {
+          "slot": 4,
+          "livello": 2,
+          "generatorId": "g8_equazioni_lineari_raggruppamento",
+          "argomento": "equazioni di primo grado"
+        },
+        {
+          "slot": 5,
+          "livello": 2,
+          "generatorId": "eni_circonferenza_cerchio",
+          "argomento": "circonferenza e cerchio"
+        },
+        {
+          "slot": 6,
+          "livello": 2,
+          "generatorId": "eni_poligoni_inscritti_circoscritti",
+          "argomento": "poligoni inscritti e circoscritti"
+        },
+        {
+          "slot": 7,
+          "livello": 3,
+          "generatorId": "g8_problema_con_equazione",
+          "argomento": "equazioni di primo grado"
+        },
+        {
+          "slot": 8,
+          "livello": 3,
+          "generatorId": "eni_probabilita_composta",
+          "argomento": "probabilità"
+        }
+      ]
+    },
+    {
+      "luogo": "faro_coordinate",
+      "avventura": "enigmora",
+      "oggettoGiocoId": "quadrante_equazioni",
+      "superficie": "combination_door",
+      "esercizi": [
+        {
+          "slot": 1,
+          "livello": 1,
+          "generatorId": "g8_piano_cartesiano_quadranti",
+          "argomento": "piano cartesiano"
+        },
+        {
+          "slot": 2,
+          "livello": 1,
+          "generatorId": "eni_retta_mx_q_valore",
+          "argomento": "retta y = mx + q"
+        },
+        {
+          "slot": 3,
+          "livello": 1,
+          "generatorId": "eni_poliedri_volume_prisma",
+          "argomento": "poliedri"
+        },
+        {
+          "slot": 4,
+          "livello": 2,
+          "generatorId": "g8_distanza_punti_cartesiani",
+          "argomento": "piano cartesiano"
+        },
+        {
+          "slot": 5,
+          "livello": 2,
+          "generatorId": "g8_rette_parallele_perpendicolari",
+          "argomento": "retta y = mx + q"
+        },
+        {
+          "slot": 6,
+          "livello": 2,
+          "generatorId": "eni_poliedri_piramide",
+          "argomento": "poliedri"
+        },
+        {
+          "slot": 7,
+          "livello": 3,
+          "generatorId": "eni_solidi_rotazione",
+          "argomento": "solidi di rotazione"
+        },
+        {
+          "slot": 8,
+          "livello": 3,
+          "generatorId": "eni_densita_massa_volume",
+          "argomento": "densità"
+        }
+      ]
+    },
+    {
+      "luogo": "santuario_sequenze",
+      "avventura": "chora",
+      "oggettoGiocoId": "gioco_sequenze",
+      "superficie": "stone_slab",
+      "choraGameId": "sequenze",
+      "esercizi": []
+    },
+    {
+      "luogo": "santuario_matrici",
+      "avventura": "chora",
+      "oggettoGiocoId": "gioco_matrici",
+      "superficie": "stone_slab",
+      "choraGameId": "matrici",
+      "esercizi": []
+    },
+    {
+      "luogo": "santuario_equazioni",
+      "avventura": "chora",
+      "oggettoGiocoId": "gioco_equazioni",
+      "superficie": "chalkboard",
+      "choraGameId": "equazioni",
+      "esercizi": []
+    },
+    {
+      "luogo": "santuario_bilancia",
+      "avventura": "chora",
+      "oggettoGiocoId": "gioco_bilancia",
+      "superficie": "chess_table",
+      "choraGameId": "bilancia",
+      "esercizi": []
+    },
+    {
+      "luogo": "santuario_quadrati",
+      "avventura": "chora",
+      "oggettoGiocoId": "gioco_quadrati",
+      "superficie": "stone_slab",
+      "choraGameId": "quadrati",
+      "esercizi": []
+    },
+    {
+      "luogo": "santuario_fiammiferi",
+      "avventura": "chora",
+      "oggettoGiocoId": "gioco_fiammiferi",
+      "superficie": "chess_table",
+      "choraGameId": "fiammiferi",
+      "esercizi": []
+    },
+    {
+      "luogo": "santuario_codice",
+      "avventura": "chora",
+      "oggettoGiocoId": "gioco_codice",
+      "superficie": "combination_door",
+      "choraGameId": "codice",
+      "esercizi": []
+    },
+    {
+      "luogo": "santuario_sudoku",
+      "avventura": "chora",
+      "oggettoGiocoId": "gioco_sudoku",
+      "superficie": "stone_slab",
+      "choraGameId": "sudoku",
+      "esercizi": []
+    },
+    {
+      "luogo": "santuario_pixelarium",
+      "avventura": "chora",
+      "oggettoGiocoId": "gioco_pixelarium",
+      "superficie": "loom",
+      "choraGameId": "pixelarium",
+      "esercizi": []
+    },
+    {
+      "luogo": "santuario_tangram",
+      "avventura": "chora",
+      "oggettoGiocoId": "gioco_tangram",
+      "superficie": "chess_table",
+      "choraGameId": "tangram",
+      "esercizi": []
+    },
+    {
+      "luogo": "santuario_cinque_case",
+      "avventura": "chora",
+      "oggettoGiocoId": "gioco_cinque_case",
+      "superficie": "parchment",
+      "choraGameId": "cinque_case",
+      "esercizi": []
+    },
+    {
+      "luogo": "santuario_labirinto",
+      "avventura": "chora",
+      "oggettoGiocoId": "gioco_labirinto",
+      "superficie": "combination_door",
+      "choraGameId": "labirinto",
+      "esercizi": []
+    }
+  ],
+  "generatori": [
+    {
+      "id": "g6_angoli_complementari_supplementari",
+      "nome": "Angoli Complementari e Supplementari",
+      "avventura": "numeralia",
+      "luogo": "ponte_multipli",
+      "livello": 1,
+      "argomento": "angoli"
+    },
+    {
+      "id": "g6_criteri_divisibilita",
+      "nome": "Criteri di Divisibilità",
+      "avventura": "numeralia",
+      "luogo": "bosco_pietre_incise",
+      "livello": 1,
+      "argomento": "divisibilità"
+    },
+    {
+      "id": "g6_piramidi_numeriche",
+      "nome": "Piramidi delle Somme",
+      "avventura": "numeralia",
+      "luogo": "sanctuarium_numerorum",
+      "livello": 1,
+      "argomento": "operazioni e proprietà"
+    },
+    {
+      "id": "g6_tipo_frazione",
+      "nome": "Frazioni Proprie, Improprie e Apparenti",
+      "avventura": "numeralia",
+      "luogo": "ponte_multipli",
+      "livello": 1,
+      "argomento": "frazioni di base"
+    },
+    {
+      "id": "num_insiemi_cardinalita",
+      "nome": "Insiemi e Cardinalità",
+      "avventura": "numeralia",
+      "luogo": "sanctuarium_numerorum",
+      "livello": 1,
+      "argomento": "insiemi"
+    },
+    {
+      "id": "num_naturali_valore_posizionale",
+      "nome": "Numeri Naturali e Valore Posizionale",
+      "avventura": "numeralia",
+      "luogo": "sanctuarium_numerorum",
+      "livello": 1,
+      "argomento": "numeri naturali"
+    },
+    {
+      "id": "num_potenze_valore",
+      "nome": "Calcolo di Potenze Naturali",
+      "avventura": "numeralia",
+      "luogo": "bosco_pietre_incise",
+      "livello": 1,
+      "argomento": "potenze"
+    },
+    {
+      "id": "num_raccolta_dati_frequenza",
+      "nome": "Raccolta Dati e Tabelle di Frequenza",
+      "avventura": "numeralia",
+      "luogo": "bosco_pietre_incise",
+      "livello": 1,
+      "argomento": "raccolta e rappresentazione di dati"
+    },
+    {
+      "id": "spiral_colonna_numeralia",
+      "nome": "Operazioni in Colonna (Cifre & Riporti)",
+      "avventura": "numeralia",
+      "luogo": "sanctuarium_numerorum",
+      "livello": 1,
+      "argomento": "operazioni e proprietà"
+    },
+    {
+      "id": "spiral_frazione_visiva_numeralia",
+      "nome": "Laboratorio Visivo delle Frazioni",
+      "avventura": "numeralia",
+      "luogo": "ponte_multipli",
+      "livello": 1,
+      "argomento": "frazioni di base"
+    },
+    {
+      "id": "spiral_geometria_angoli_numeralia",
+      "nome": "Manipolatore Angoli e Triangoli",
+      "avventura": "numeralia",
+      "luogo": "ponte_multipli",
+      "livello": 1,
+      "argomento": "angoli"
+    },
+    {
+      "id": "g6_conversioni_metriche",
+      "nome": "Equivalenze del Sistema Metrico",
+      "avventura": "numeralia",
+      "luogo": "sanctuarium_numerorum",
+      "livello": 2,
+      "argomento": "segmenti"
+    },
+    {
+      "id": "g6_disuguaglianza_triangolare",
+      "nome": "Disuguaglianza Triangolare",
+      "avventura": "numeralia",
+      "luogo": "ponte_multipli",
+      "livello": 2,
+      "argomento": "triangoli"
+    },
+    {
+      "id": "g6_frazione_quantita",
+      "nome": "Frazione di una Quantità",
+      "avventura": "numeralia",
+      "luogo": "ponte_multipli",
+      "livello": 2,
+      "argomento": "frazioni di base"
+    },
+    {
+      "id": "g6_frazioni_equivalenti",
+      "nome": "Semplificazione ai Minimi Termini",
+      "avventura": "numeralia",
+      "luogo": "ponte_multipli",
+      "livello": 2,
+      "argomento": "frazioni di base"
+    },
+    {
+      "id": "g6_perimetro_poligoni",
+      "nome": "Perimetro di Poligoni Regolari",
+      "avventura": "numeralia",
+      "luogo": "ponte_multipli",
+      "livello": 2,
+      "argomento": "poligoni"
+    },
+    {
+      "id": "g6_scomposizione_primi",
+      "nome": "Scomposizione in Fattori Primi",
+      "avventura": "numeralia",
+      "luogo": "bosco_pietre_incise",
+      "livello": 2,
+      "argomento": "numeri primi"
+    },
+    {
+      "id": "g6_sequenze_figurative",
+      "nome": "Sequenze Geometriche e Pattern",
+      "avventura": "numeralia",
+      "luogo": "bosco_pietre_incise",
+      "livello": 2,
+      "argomento": "numeri naturali"
+    },
+    {
+      "id": "g7_notazione_scientifica",
+      "nome": "Notazione Scientifica di Base",
+      "avventura": "numeralia",
+      "luogo": "bosco_pietre_incise",
+      "livello": 2,
+      "argomento": "notazione scientifica di base"
+    },
+    {
+      "id": "g7_proprieta_potenze_basi_uguali",
+      "nome": "Proprietà delle Potenze",
+      "avventura": "numeralia",
+      "luogo": "bosco_pietre_incise",
+      "livello": 2,
+      "argomento": "potenze"
+    },
+    {
+      "id": "num_enti_geometrici_fondamentali",
+      "nome": "Enti Geometrici Fondamentali",
+      "avventura": "numeralia",
+      "luogo": "sanctuarium_numerorum",
+      "livello": 2,
+      "argomento": "enti geometrici"
+    },
+    {
+      "id": "num_segmenti_somma_differenza",
+      "nome": "Segmenti: Somma e Differenza",
+      "avventura": "numeralia",
+      "luogo": "sanctuarium_numerorum",
+      "livello": 2,
+      "argomento": "segmenti"
+    },
+    {
+      "id": "spiral_associazioni_numeralia",
+      "nome": "Associazioni di Frazioni e Multipli",
+      "avventura": "numeralia",
+      "luogo": "bosco_pietre_incise",
+      "livello": 2,
+      "argomento": "frazioni di base"
+    },
+    {
+      "id": "spiral_box_numeralia",
+      "nome": "Completamento Caselle Mancanti",
+      "avventura": "numeralia",
+      "luogo": "sanctuarium_numerorum",
+      "livello": 2,
+      "argomento": "operazioni e proprietà"
+    },
+    {
+      "id": "spiral_ordinamento_numeralia",
+      "nome": "Ordinamento Frazioni e Decimali",
+      "avventura": "numeralia",
+      "luogo": "ponte_multipli",
+      "livello": 2,
+      "argomento": "frazioni di base"
+    },
+    {
+      "id": "g6_calcolo_mcd",
+      "nome": "Massimo Comune Divisore (MCD)",
+      "avventura": "numeralia",
+      "luogo": "bosco_pietre_incise",
+      "livello": 3,
+      "argomento": "MCD e mcm"
+    },
+    {
+      "id": "g6_calcolo_mcm",
+      "nome": "Minimo Comune Multiplo (mcm)",
+      "avventura": "numeralia",
+      "luogo": "bosco_pietre_incise",
+      "livello": 3,
+      "argomento": "MCD e mcm"
+    },
+    {
+      "id": "g6_espressioni_aritmetiche",
+      "nome": "Espressioni con Parentesi",
+      "avventura": "numeralia",
+      "luogo": "sanctuarium_numerorum",
+      "livello": 3,
+      "argomento": "operazioni e proprietà"
+    },
+    {
+      "id": "g6_somma_angoli_interni",
+      "nome": "Somma degli Angoli Interni",
+      "avventura": "numeralia",
+      "luogo": "ponte_multipli",
+      "livello": 3,
+      "argomento": "poligoni"
+    },
+    {
+      "id": "num_triangoli_perimetro_angoli",
+      "nome": "Triangoli: Lati e Angoli",
+      "avventura": "numeralia",
+      "luogo": "ponte_multipli",
+      "livello": 3,
+      "argomento": "triangoli"
+    },
+    {
+      "id": "spiral_problema_tappe_numeralia",
+      "nome": "Problema a Tappe della Valle",
+      "avventura": "numeralia",
+      "luogo": "sanctuarium_numerorum",
+      "livello": 3,
+      "argomento": "operazioni e proprietà"
+    },
+    {
+      "id": "ari_decimali_limitati_periodici",
+      "nome": "Decimali Limitati e Periodici",
+      "avventura": "arithmos",
+      "luogo": "agora_rapporti",
+      "livello": 1,
+      "argomento": "decimali limitati e periodici"
+    },
+    {
+      "id": "ari_equiestensione",
+      "nome": "Equiestensione di Figure Piane",
+      "avventura": "arithmos",
+      "luogo": "terrazza_pitagora",
+      "livello": 1,
+      "argomento": "equiestensione"
+    },
+    {
+      "id": "ari_media",
+      "nome": "Media Aritmetica",
+      "avventura": "arithmos",
+      "luogo": "molo_bilance",
+      "livello": 1,
+      "argomento": "media"
+    },
+    {
+      "id": "ari_moda",
+      "nome": "Moda Statistica",
+      "avventura": "arithmos",
+      "luogo": "molo_bilance",
+      "livello": 1,
+      "argomento": "moda"
+    },
+    {
+      "id": "ari_percentuale_base",
+      "nome": "Calcolo Percentuale di Base",
+      "avventura": "arithmos",
+      "luogo": "molo_bilance",
+      "livello": 1,
+      "argomento": "percentuali"
+    },
+    {
+      "id": "ari_quadrilateri_proprieta",
+      "nome": "Proprietà dei Quadrilateri",
+      "avventura": "arithmos",
+      "luogo": "terrazza_pitagora",
+      "livello": 1,
+      "argomento": "quadrilateri"
+    },
+    {
+      "id": "ari_rapporti_semplici",
+      "nome": "Rapporti tra Grandezze",
+      "avventura": "arithmos",
+      "luogo": "agora_rapporti",
+      "livello": 1,
+      "argomento": "rapporti"
+    },
+    {
+      "id": "g6_somma_frazioni",
+      "nome": "Somma e Sottrazione di Frazioni",
+      "avventura": "arithmos",
+      "luogo": "agora_rapporti",
+      "livello": 1,
+      "argomento": "operazioni con le frazioni"
+    },
+    {
+      "id": "g8_radici_quadrate_perfette",
+      "nome": "Radici Quadrate di Quadrati Perfetti",
+      "avventura": "arithmos",
+      "luogo": "terrazza_pitagora",
+      "livello": 1,
+      "argomento": "radice quadrata"
+    },
+    {
+      "id": "spiral_colonna_arithmos",
+      "nome": "Operazioni in Colonna con Decimali",
+      "avventura": "arithmos",
+      "luogo": "agora_rapporti",
+      "livello": 1,
+      "argomento": "decimali limitati e periodici"
+    },
+    {
+      "id": "spiral_frazione_visiva_arithmos",
+      "nome": "Frazioni Equivalenti e Rapporti Grafici",
+      "avventura": "arithmos",
+      "luogo": "agora_rapporti",
+      "livello": 1,
+      "argomento": "rapporti"
+    },
+    {
+      "id": "ari_frazione_generatrice",
+      "nome": "Frazioni Generatrici",
+      "avventura": "arithmos",
+      "luogo": "agora_rapporti",
+      "livello": 2,
+      "argomento": "frazioni generatrici"
+    },
+    {
+      "id": "ari_isometrie_misure",
+      "nome": "Isometrie nel Piano",
+      "avventura": "arithmos",
+      "luogo": "terrazza_pitagora",
+      "livello": 2,
+      "argomento": "isometrie"
+    },
+    {
+      "id": "ari_mediana",
+      "nome": "Mediana Statistica",
+      "avventura": "arithmos",
+      "luogo": "molo_bilance",
+      "livello": 2,
+      "argomento": "mediana"
+    },
+    {
+      "id": "g6_prodotto_frazioni",
+      "nome": "Moltiplicazione e Divisione di Frazioni",
+      "avventura": "arithmos",
+      "luogo": "agora_rapporti",
+      "livello": 2,
+      "argomento": "operazioni con le frazioni"
+    },
+    {
+      "id": "g7_area_rombo_trapezio",
+      "nome": "Area del Rombo e del Trapezio",
+      "avventura": "arithmos",
+      "luogo": "terrazza_pitagora",
+      "livello": 2,
+      "argomento": "aree"
+    },
+    {
+      "id": "g7_calcolo_ipotenusa_cateto",
+      "nome": "Calcolo di Ipotenusa o Cateto",
+      "avventura": "arithmos",
+      "luogo": "terrazza_pitagora",
+      "livello": 2,
+      "argomento": "Pitagora"
+    },
+    {
+      "id": "g7_calcolo_percentuali_sconti",
+      "nome": "Percentuali e Sconti Reali",
+      "avventura": "arithmos",
+      "luogo": "molo_bilance",
+      "livello": 2,
+      "argomento": "sconti"
+    },
+    {
+      "id": "g7_proprieta_proporzioni",
+      "nome": "Proprietà Fondamentale delle Proporzioni",
+      "avventura": "arithmos",
+      "luogo": "agora_rapporti",
+      "livello": 2,
+      "argomento": "proporzioni"
+    },
+    {
+      "id": "g7_scala_riduzione",
+      "nome": "Scale di Riduzione Cartografica",
+      "avventura": "arithmos",
+      "luogo": "molo_bilance",
+      "livello": 2,
+      "argomento": "rapporti"
+    },
+    {
+      "id": "g7_termine_incognito_proporzione",
+      "nome": "Calcolo dell'Incognita x",
+      "avventura": "arithmos",
+      "luogo": "agora_rapporti",
+      "livello": 2,
+      "argomento": "proporzioni"
+    },
+    {
+      "id": "g7_terne_pitagoriche",
+      "nome": "Riconoscimento Terne Pitagoriche",
+      "avventura": "arithmos",
+      "luogo": "terrazza_pitagora",
+      "livello": 2,
+      "argomento": "Pitagora"
+    },
+    {
+      "id": "g8_media_mediana_moda",
+      "nome": "Indici Statistici (Media, Mediana, Moda)",
+      "avventura": "arithmos",
+      "luogo": "molo_bilance",
+      "livello": 2,
+      "argomento": "media, moda, mediana"
+    },
+    {
+      "id": "g8_proprieta_radici_prodotto_quoziente",
+      "nome": "Proprietà del Prodotto di Radici",
+      "avventura": "arithmos",
+      "luogo": "terrazza_pitagora",
+      "livello": 2,
+      "argomento": "radice quadrata"
+    },
+    {
+      "id": "g8_razionali_vs_irrazionali",
+      "nome": "Somma di Radici Quadrate Esatte",
+      "avventura": "arithmos",
+      "luogo": "terrazza_pitagora",
+      "livello": 2,
+      "argomento": "radice quadrata"
+    },
+    {
+      "id": "g8_stima_radici_irrazionali",
+      "nome": "Stima della Radice Quadrata",
+      "avventura": "arithmos",
+      "luogo": "terrazza_pitagora",
+      "livello": 2,
+      "argomento": "radice quadrata"
+    },
+    {
+      "id": "spiral_associazioni_arithmos",
+      "nome": "Associazioni di Proporzioni e Sconti",
+      "avventura": "arithmos",
+      "luogo": "molo_bilance",
+      "livello": 2,
+      "argomento": "percentuali"
+    },
+    {
+      "id": "spiral_box_arithmos",
+      "nome": "Completamento Caselle Mancanti",
+      "avventura": "arithmos",
+      "luogo": "agora_rapporti",
+      "livello": 2,
+      "argomento": "proporzioni"
+    },
+    {
+      "id": "spiral_geometria_pitagora_arithmos",
+      "nome": "Costruttore di Aree e Pitagora",
+      "avventura": "arithmos",
+      "luogo": "terrazza_pitagora",
+      "livello": 2,
+      "argomento": "Pitagora"
+    },
+    {
+      "id": "spiral_ordinamento_arithmos",
+      "nome": "Ordinamento Decimali e Frazioni",
+      "avventura": "arithmos",
+      "luogo": "agora_rapporti",
+      "livello": 2,
+      "argomento": "decimali limitati e periodici"
+    },
+    {
+      "id": "ari_espressioni_frazionarie",
+      "nome": "Espressioni Frazionarie",
+      "avventura": "arithmos",
+      "luogo": "agora_rapporti",
+      "livello": 3,
+      "argomento": "espressioni frazionarie"
+    },
+    {
+      "id": "ari_interesse_semplice",
+      "nome": "Interesse Semplice",
+      "avventura": "arithmos",
+      "luogo": "molo_bilance",
+      "livello": 3,
+      "argomento": "interessi"
+    },
+    {
+      "id": "g7_pitagora_rettangolo_quadrato",
+      "nome": "Diagonale di Rettangolo e Quadrato",
+      "avventura": "arithmos",
+      "luogo": "terrazza_pitagora",
+      "livello": 3,
+      "argomento": "Pitagora"
+    },
+    {
+      "id": "g7_pitagora_triangolo_isoscele",
+      "nome": "Altezza del Triangolo Isoscele",
+      "avventura": "arithmos",
+      "luogo": "terrazza_pitagora",
+      "livello": 3,
+      "argomento": "Pitagora"
+    },
+    {
+      "id": "g7_tre_semplice_diretto_inverso",
+      "nome": "Proporzionalità Diretta e Inversa",
+      "avventura": "arithmos",
+      "luogo": "agora_rapporti",
+      "livello": 3,
+      "argomento": "proporzionalità diretta e inversa"
+    },
+    {
+      "id": "g8_espressioni_con_radici",
+      "nome": "Espressioni sotto Radice Quadrata",
+      "avventura": "arithmos",
+      "luogo": "terrazza_pitagora",
+      "livello": 3,
+      "argomento": "radice quadrata"
+    },
+    {
+      "id": "game_mercato_sommaterra",
+      "nome": "Bottega & Mercato di Sommaterra",
+      "avventura": "arithmos",
+      "luogo": "molo_bilance",
+      "livello": 3,
+      "argomento": "sconti"
+    },
+    {
+      "id": "spiral_espressione_arithmos",
+      "nome": "Costruzione di Espressioni",
+      "avventura": "arithmos",
+      "luogo": "agora_rapporti",
+      "livello": 3,
+      "argomento": "espressioni frazionarie"
+    },
+    {
+      "id": "spiral_problema_tappe_arithmos",
+      "nome": "Problema a Tappe delle Proporzioni e Aree",
+      "avventura": "arithmos",
+      "luogo": "molo_bilance",
+      "livello": 3,
+      "argomento": "aree"
+    },
+    {
+      "id": "eni_calcolo_letterale_valore",
+      "nome": "Valore di Espressioni Letterali",
+      "avventura": "enigmora",
+      "luogo": "osservatorio_trama",
+      "livello": 1,
+      "argomento": "calcolo letterale"
+    },
+    {
+      "id": "eni_poliedri_volume_prisma",
+      "nome": "Poliedri: Prisma e Parallelepipedo",
+      "avventura": "enigmora",
+      "luogo": "faro_coordinate",
+      "livello": 1,
+      "argomento": "poliedri"
+    },
+    {
+      "id": "eni_retta_mx_q_valore",
+      "nome": "Equazione della Retta y = mx + q",
+      "avventura": "enigmora",
+      "luogo": "faro_coordinate",
+      "livello": 1,
+      "argomento": "retta y = mx + q"
+    },
+    {
+      "id": "eni_similitudine_lati",
+      "nome": "Similitudine e Rapporto tra Aree",
+      "avventura": "enigmora",
+      "luogo": "scogliera_segnali",
+      "livello": 1,
+      "argomento": "similitudine"
+    },
+    {
+      "id": "g7_prodotto_interi_segno",
+      "nome": "Moltiplicazione e Divisione con Segno",
+      "avventura": "enigmora",
+      "luogo": "osservatorio_trama",
+      "livello": 1,
+      "argomento": "numeri relativi"
+    },
+    {
+      "id": "g7_somma_algebrica_interi",
+      "nome": "Somma Algebrica di Numeri Interi",
+      "avventura": "enigmora",
+      "luogo": "osservatorio_trama",
+      "livello": 1,
+      "argomento": "numeri relativi"
+    },
+    {
+      "id": "g8_equazioni_lineari_base",
+      "nome": "Equazioni Lineari Elementari",
+      "avventura": "enigmora",
+      "luogo": "scogliera_segnali",
+      "livello": 1,
+      "argomento": "equazioni di primo grado"
+    },
+    {
+      "id": "g8_piano_cartesiano_quadranti",
+      "nome": "Coordinate Cartesiane e Quadranti",
+      "avventura": "enigmora",
+      "luogo": "faro_coordinate",
+      "livello": 1,
+      "argomento": "piano cartesiano"
+    },
+    {
+      "id": "g8_probabilita_classica",
+      "nome": "Calcolo della Probabilità Classica",
+      "avventura": "enigmora",
+      "luogo": "scogliera_segnali",
+      "livello": 1,
+      "argomento": "probabilità"
+    },
+    {
+      "id": "eni_circonferenza_cerchio",
+      "nome": "Circonferenza e Cerchio",
+      "avventura": "enigmora",
+      "luogo": "scogliera_segnali",
+      "livello": 2,
+      "argomento": "circonferenza e cerchio"
+    },
+    {
+      "id": "eni_poliedri_piramide",
+      "nome": "Poliedri: Volume della Piramide",
+      "avventura": "enigmora",
+      "luogo": "faro_coordinate",
+      "livello": 2,
+      "argomento": "poliedri"
+    },
+    {
+      "id": "eni_poligoni_inscritti_circoscritti",
+      "nome": "Poligoni Inscritti e Circoscritti",
+      "avventura": "enigmora",
+      "luogo": "scogliera_segnali",
+      "livello": 2,
+      "argomento": "poligoni inscritti e circoscritti"
+    },
+    {
+      "id": "eni_polinomi_grado_valore",
+      "nome": "Polinomi: Riduzione e Valore",
+      "avventura": "enigmora",
+      "luogo": "osservatorio_trama",
+      "livello": 2,
+      "argomento": "polinomi"
+    },
+    {
+      "id": "g8_distanza_punti_cartesiani",
+      "nome": "Distanza tra Due Punti",
+      "avventura": "enigmora",
+      "luogo": "faro_coordinate",
+      "livello": 2,
+      "argomento": "piano cartesiano"
+    },
+    {
+      "id": "g8_equazioni_lineari_raggruppamento",
+      "nome": "Equazioni con Trasporto di Termini",
+      "avventura": "enigmora",
+      "luogo": "scogliera_segnali",
+      "livello": 2,
+      "argomento": "equazioni di primo grado"
+    },
+    {
+      "id": "g8_prodotto_monomi_polinomi",
+      "nome": "Prodotto di Monomi",
+      "avventura": "enigmora",
+      "luogo": "osservatorio_trama",
+      "livello": 2,
+      "argomento": "monomi"
+    },
+    {
+      "id": "g8_rette_parallele_perpendicolari",
+      "nome": "Rette Parallele e Perpendicolari",
+      "avventura": "enigmora",
+      "luogo": "faro_coordinate",
+      "livello": 2,
+      "argomento": "retta y = mx + q"
+    },
+    {
+      "id": "g8_somma_monomi_simili",
+      "nome": "Somma Algebrica di Monomi Simili",
+      "avventura": "enigmora",
+      "luogo": "osservatorio_trama",
+      "livello": 2,
+      "argomento": "monomi"
+    },
+    {
+      "id": "spiral_associazioni_enigmora",
+      "nome": "Associazioni di Equazioni e Solidi",
+      "avventura": "enigmora",
+      "luogo": "scogliera_segnali",
+      "livello": 2,
+      "argomento": "equazioni di primo grado"
+    },
+    {
+      "id": "spiral_box_enigmora",
+      "nome": "Completamento Caselle Mancanti",
+      "avventura": "enigmora",
+      "luogo": "scogliera_segnali",
+      "livello": 2,
+      "argomento": "equazioni di primo grado"
+    },
+    {
+      "id": "spiral_geometria_solidi_enigmora",
+      "nome": "Laboratorio dei Solidi e Coordinate",
+      "avventura": "enigmora",
+      "luogo": "faro_coordinate",
+      "livello": 2,
+      "argomento": "poliedri"
+    },
+    {
+      "id": "spiral_ordinamento_enigmora",
+      "nome": "Ordinamento Numeri Relativi e Frazioni",
+      "avventura": "enigmora",
+      "luogo": "osservatorio_trama",
+      "livello": 2,
+      "argomento": "numeri relativi"
+    },
+    {
+      "id": "eni_densita_massa_volume",
+      "nome": "Densità, Massa e Volume",
+      "avventura": "enigmora",
+      "luogo": "faro_coordinate",
+      "livello": 3,
+      "argomento": "densità"
+    },
+    {
+      "id": "eni_probabilita_composta",
+      "nome": "Probabilità Composta di Eventi Indipendenti",
+      "avventura": "enigmora",
+      "luogo": "scogliera_segnali",
+      "livello": 3,
+      "argomento": "probabilità"
+    },
+    {
+      "id": "eni_prodotti_notevoli",
+      "nome": "Prodotti Notevoli",
+      "avventura": "enigmora",
+      "luogo": "osservatorio_trama",
+      "livello": 3,
+      "argomento": "prodotti notevoli"
+    },
+    {
+      "id": "eni_solidi_rotazione",
+      "nome": "Solidi di Rotazione: Cilindro e Cono",
+      "avventura": "enigmora",
+      "luogo": "faro_coordinate",
+      "livello": 3,
+      "argomento": "solidi di rotazione"
+    },
+    {
+      "id": "g7_potenze_esponente_negativo_segno",
+      "nome": "Potenze con Base Negativa",
+      "avventura": "enigmora",
+      "luogo": "osservatorio_trama",
+      "livello": 3,
+      "argomento": "numeri relativi"
+    },
+    {
+      "id": "g8_problema_con_equazione",
+      "nome": "Problemi Modellizzabili con Equazioni",
+      "avventura": "enigmora",
+      "luogo": "scogliera_segnali",
+      "livello": 3,
+      "argomento": "equazioni di primo grado"
+    },
+    {
+      "id": "spiral_formule_inverse_enigmora",
+      "nome": "Formule Inverse e Caccia all'Errore",
+      "avventura": "enigmora",
+      "luogo": "osservatorio_trama",
+      "livello": 3,
+      "argomento": "calcolo letterale"
+    },
+    {
+      "id": "spiral_problema_tappe_enigmora",
+      "nome": "Problema a Tappe delle Antiche Rune",
+      "avventura": "enigmora",
+      "luogo": "scogliera_segnali",
+      "livello": 3,
+      "argomento": "equazioni di primo grado"
+    },
+    {
+      "id": "g6_quadrati_magici_fondamenti",
+      "nome": "Quadrato Magico di Base",
+      "avventura": "chora",
+      "luogo": "santuario_quadrati",
+      "livello": 1,
+      "argomento": "logica aritmetica"
+    },
+    {
+      "id": "g6_sudoku_mini_4x4",
+      "nome": "Mini-Sudoku delle Cifre 4×4",
+      "avventura": "chora",
+      "luogo": "santuario_sudoku",
+      "livello": 1,
+      "argomento": "logica deduttiva"
+    },
+    {
+      "id": "g7_bilance_relazioni",
+      "nome": "Bilance Logiche a Due Piatti",
+      "avventura": "chora",
+      "luogo": "santuario_bilancia",
+      "livello": 1,
+      "argomento": "equilibri logici"
+    },
+    {
+      "id": "game_bilance_matematiche",
+      "nome": "Bilance del Mercante",
+      "avventura": "chora",
+      "luogo": "santuario_bilancia",
+      "livello": 1,
+      "argomento": "equilibri logici"
+    },
+    {
+      "id": "game_equazioni_visive",
+      "nome": "Equazioni Visive del Foro",
+      "avventura": "chora",
+      "luogo": "santuario_equazioni",
+      "livello": 1,
+      "argomento": "logica simbolica"
+    },
+    {
+      "id": "game_sequenze_numeriche",
+      "nome": "Sequenze Logiche & Regole",
+      "avventura": "chora",
+      "luogo": "santuario_sequenze",
+      "livello": 1,
+      "argomento": "sequenze logiche"
+    },
+    {
+      "id": "g7_deduzione_cinque_case",
+      "nome": "L'Enigma delle Case Colorate",
+      "avventura": "chora",
+      "luogo": "santuario_cinque_case",
+      "livello": 2,
+      "argomento": "logica deduttiva"
+    },
+    {
+      "id": "g7_fiammiferi_equazioni",
+      "nome": "Equazioni con Segmenti & Fiammiferi",
+      "avventura": "chora",
+      "luogo": "santuario_fiammiferi",
+      "livello": 2,
+      "argomento": "logica geometrica"
+    },
+    {
+      "id": "g7_matrice_simmetrie",
+      "nome": "Matrici di Figure e Rotazioni",
+      "avventura": "chora",
+      "luogo": "santuario_matrici",
+      "livello": 2,
+      "argomento": "simmetria e rotazioni"
+    },
+    {
+      "id": "g8_codice_segreto_colori",
+      "nome": "Decifrazione del Codice Segreto",
+      "avventura": "chora",
+      "luogo": "santuario_codice",
+      "livello": 2,
+      "argomento": "logica combinatoria"
+    },
+    {
+      "id": "g8_tangram_composizione",
+      "nome": "Il Laboratorio dei Tangram",
+      "avventura": "chora",
+      "luogo": "santuario_tangram",
+      "livello": 2,
+      "argomento": "equiestensione logica"
+    },
+    {
+      "id": "game_puzzle_fiammiferi",
+      "nome": "Fiammiferi e Segmenti",
+      "avventura": "chora",
+      "luogo": "santuario_fiammiferi",
+      "livello": 2,
+      "argomento": "logica geometrica"
+    },
+    {
+      "id": "game_quadrati_magici",
+      "nome": "Quadrati Magici 3×3",
+      "avventura": "chora",
+      "luogo": "santuario_quadrati",
+      "livello": 2,
+      "argomento": "logica aritmetica"
+    },
+    {
+      "id": "g8_labirinto_porte_logiche",
+      "nome": "Le Porte del Labirinto Logico",
+      "avventura": "chora",
+      "luogo": "santuario_labirinto",
+      "livello": 3,
+      "argomento": "logica booleana"
+    },
+    {
+      "id": "g8_nonogram_pixel_cartesio",
+      "nome": "Il Codice Pixel Nonogram",
+      "avventura": "chora",
+      "luogo": "santuario_pixelarium",
+      "livello": 3,
+      "argomento": "logica su griglia"
+    }
+  ]
+}
